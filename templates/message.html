@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ message.title }}{% endblock %}
+{% block content %}
+<div class="timeline mt-4">
+  <h2 class="mb-4">{{ message.title }}</h2>
+  {% for step in message.timeline %}
+  <div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-content">
+      <h5>{{ step.title }}</h5>
+      <p>{{ step.text }}</p>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+<a href="{{ url_for('messages_page') }}" class="btn btn-secondary mt-3">Back to messages</a>
+{% endblock %}

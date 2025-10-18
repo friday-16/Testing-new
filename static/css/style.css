@@ -1,0 +1,74 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(180deg,#fff,#fff);
+  padding-top: 30px;
+  padding-bottom: 40px;
+  color: #222;
+}
+
+/* Welcome hero */
+.welcome-hero {
+  min-height: 60vh;
+  background: linear-gradient(135deg, #ffd6e0 0%, #fff1f3 100%);
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+.card p {
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+/* small helper */
+.lead { font-size: 1.05rem; 
+}
+
+.timeline {
+  position: relative;
+  margin: 20px 0;
+  padding: 10px 0;
+  border-left: 3px solid #007bff;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+  padding-left: 25px;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 5px;
+  left: -10px;
+  width: 15px;
+  height: 15px;
+  background: #007bff;
+  border-radius: 50%;
+}
+
+.timeline-content {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.story-container {
+  display: flex;
+  justify-content: center;
+}
+
+.story-card {
+  max-width: 700px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+

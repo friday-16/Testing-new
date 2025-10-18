@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Stories{% endblock %}
+{% block content %}
+<h2 class="mt-4">Stories</h2>
+<div class="row mt-3">
+  {% for id, m in messages.items() %}
+  <div class="col-md-4 mb-3">
+    <div class="card p-3 h-100 d-flex flex-column justify-content-between">
+      <h5>{{ m.title }}</h5>
+      <p class="text-muted">{{ m.note }}</p>
+      <a href="{{ url_for('story', sid=id) }}" class="btn btn-sm btn-primary mt-auto">Read</a>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}
